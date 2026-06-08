@@ -1,0 +1,68 @@
+h1, h2, h3 { margin:0; padding:0; font-weight:normal; font-style:normal; }
+a { color:#5D5D9E; } 
+a:visited { color:#5D5D9E; } 
+a:active { color:#5C615E; } 
+a:hover { color:#B2B3B4; } 
+#button_6a66f0ab { vertical-align: bottom; border-radius: 16px; position:relative; display: inline-block; margin:4px 0px 0px 0px;width:120px; height:32px; background-color:#8000FF; box-shadow: 7px 7px 10px -5px rgba(0, 0, 0, 0.784314);  }
+#button_6a66f0ab:hover { background-color:#8000FF;  }
+#button_6a66f0ab:hover span { color:#FFFFFF; }
+#button_46d16b { vertical-align: bottom; border-radius: 16px; position:relative; display: inline-block; margin:4px 0px 0px 0px;width:120px; height:32px; background-color:#8000FF; box-shadow: 7px 7px 10px -5px rgba(0, 0, 0, 0.784314);  }
+#button_46d16b:hover { background-color:#8000FF;  }
+#button_46d16b:hover span { color:#FFFFFF; }
+#button_73017a78 { vertical-align: bottom; border-radius: 16px; position:relative; display: inline-block; margin:4px 0px 0px 0px;width:120px; height:32px; background-color:#8000FF; box-shadow: 7px 7px 10px -5px rgba(0, 0, 0, 0.784314);  }
+#button_73017a78:hover { background-color:#8000FF;  }
+#button_73017a78:hover span { color:#FFFFFF; }
+#elem_71742726_button {  position: relative;  width:100%;  height:40px; font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#000000;  cursor: pointer;  background-color: #8000ff;  border: none;   padding-left: 20px;  outline: none;  transition: 0.4s;   vertical-align: top;   text-align: left;  } 
+#elem_71742726_button:hover {  background-color: #ededed; } 
+#elem_71742726_button *.wsp_accordionButtonIndicator:after {  content: "+"; } 
+#elem_71742726_button.active *.wsp_accordionButtonIndicator:after {  content: "-"; } 
+#elem_71742726_content {  transition: max-height 0.20000000298023224s ease-out;   max-height: 0;   overflow: hidden;   margin: 0;   padding: 0;  } 
+#elem_71742726_contentPadding {  margin: 5px 15px 15px 5px; } 
+#elem_33c28df6_button {  position: relative;  width:100%;  height:40px; font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#000000;  cursor: pointer;  background-color: #8000ff;  border: none;   padding-left: 20px;  outline: none;  transition: 0.4s;   vertical-align: top;   text-align: left;  } 
+#elem_33c28df6_button:hover {  background-color: #ededed; } 
+#elem_33c28df6_button *.wsp_accordionButtonIndicator:after {  content: "+"; } 
+#elem_33c28df6_button.active *.wsp_accordionButtonIndicator:after {  content: "-"; } 
+#elem_33c28df6_content {  transition: max-height 0.20000000298023224s ease-out;   max-height: 0;   overflow: hidden;   margin: 0;   padding: 0;  } 
+#elem_33c28df6_contentPadding {  margin: 5px 15px 15px 5px; } 
+body { background-color:#000000; padding:0;  margin: 0; }
+.textstyle1 { text-align:left; }
+#container_5d26a4c5 { vertical-align: top; position:relative; display: inline-block; width:99%; min-height:124px; background:none; box-shadow: 0px 0px 7px 0px rgba(0, 0, 0, 0.588235);  }
+#container_5d26a4c5_padding { margin: 10px; display: block;  }
+.textstyle2 { text-align:center; }
+#container_22f72509 { box-sizing: border-box; vertical-align: top; position:relative; display: inline-block; width:100%; min-height:30px; background:none; border: 1px solid #404040;  }
+#img_5c9515a7 { vertical-align: bottom; border-radius: 15px; position:relative; display: inline-block; float:left; width:10%; background:none; height:auto;  }
+#heading_41e58864 { vertical-align: bottom; position:relative; display: inline-block; float:left; background:none;  }
+#heading_41e58864_padding { margin: 5px 10px 5px 10px;display: block;  }
+.textstyle3 { text-align:left;display: block }
+.textstyle4 { font-size:18pt; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF;  }
+.textstyle5 { font-size:18pt; font-family:'Century Gothic', CenturyGothic, AppleGothic, sans-serif; color:#FFFFFF;  }
+.textstyle6 { text-align:right; }
+.vcenterstyle1 { display: table; width: 100%; height: 100%; }
+.vcenterstyle2 { display: table-cell; vertical-align: middle; }
+.textstyle7 { font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF;  }
+.textstyle8 { font-size:11pt; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF;  }
+.textstyle9 { font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#000000;  }
+#container_16d91276 { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:251px; background:none;  }
+#container_16d91276_padding { margin: 10px; display: block;  }
+#container_6532fa0e { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:326px; background:none;  }
+#container_6532fa0e_padding { margin: 10px; display: block;  }
+#container_6b6534ab { vertical-align: top; position:relative; display: inline-block; float:left; width:33%; min-height:238px; background:none;  }
+#container_6b6534ab_padding { margin: 10px; display: block;  }
+.textstyle10 { font-size:48pt; font-family:'Century Gothic', CenturyGothic, AppleGothic, sans-serif; color:#FFFFFF; font-weight:bold;  }
+#container_f13da55 { vertical-align: top; position:relative; display: inline-block; float:left; width:29%; min-height:291px; background:none;  }
+#container_f13da55_padding { margin: 10px; display: block;  }
+.textstyle11 { font-size:16pt; font-family:'Century Gothic', CenturyGothic, AppleGothic, sans-serif; color:#FFFFFF;  }
+#container_250423ca { vertical-align: top; position:relative; display: inline-block; width:38%; min-height:309px; background:none;  }
+#container_250423ca_padding { margin: 10px; display: block;  }
+#video_372572cb { box-sizing: border-box; vertical-align: bottom; position:relative; display: inline-block; width:101%; background-color:#D1D1D1; border: 1px solid #A0A0A0;  }
+#text_fdbfed7 { vertical-align: bottom; position:relative; display: inline-block; width:100%; background:none;  }
+#text_fdbfed7_padding { margin: 15px 5px 5px 15px;display: block;  }
+.textstyle12 { font-size:18pt; font-family:'Century Gothic', CenturyGothic, AppleGothic, sans-serif; color:#FFFFFF; text-decoration:underline;  }
+#text_694ba68e { vertical-align: bottom; position:relative; display: inline-block; width:100%; background:none;  }
+#text_694ba68e_padding { margin: 15px 5px 5px 15px;display: block;  }
+@media only screen and (max-width: 600px)
+{
+		#container_6b6534ab { width:100%;  }
+		#container_f13da55 { width:100%;  }
+		#container_250423ca { width:100%;  }
+}

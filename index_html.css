@@ -1,0 +1,55 @@
+h1, h2, h3 { margin:0; padding:0; font-weight:normal; font-style:normal; }
+a { color:#5D5D9E; } 
+a:visited { color:#5D5D9E; } 
+a:active { color:#5C615E; } 
+a:hover { color:#B2B3B4; } 
+#button_15e95683 { vertical-align: bottom; border-radius: 16px; position:relative; display: inline-block; margin:4px 0px 0px 0px;width:120px; height:32px; background-color:#8000FF; box-shadow: 7px 7px 10px -5px rgba(0, 0, 0, 0.784314);  }
+#button_15e95683:hover { background-color:#8000FF;  }
+#button_15e95683:hover span { color:#FFFFFF; }
+#button_3c79d059 { vertical-align: bottom; border-radius: 16px; position:relative; display: inline-block; margin:4px 0px 0px 0px;width:120px; height:32px; background-color:#8000FF; box-shadow: 7px 7px 10px -5px rgba(0, 0, 0, 0.784314);  }
+#button_3c79d059:hover { background-color:#8000FF;  }
+#button_3c79d059:hover span { color:#FFFFFF; }
+#button_4e5f1f5c { vertical-align: bottom; border-radius: 16px; position:relative; display: inline-block; margin:4px 0px 0px 0px;width:120px; height:32px; background-color:#8000FF; box-shadow: 7px 7px 10px -5px rgba(0, 0, 0, 0.784314);  }
+#button_4e5f1f5c:hover { background-color:#8000FF;  }
+#button_4e5f1f5c:hover span { color:#FFFFFF; }
+#gallery_49895880 div.galleryimgcontainer { box-sizing: border-box; vertical-align: middle; display: inline-block; width: 33%; height: auto; padding: 10px;  } 
+#gallery_49895880 div.galleryimgcontainer img {  width: 100%;  height: auto;  } 
+@media only screen and (max-width:520px) { #gallery_49895880 div.galleryimgcontainer { width: 50%; } } 
+@media only screen and (max-width:420px) { #gallery_49895880 div.galleryimgcontainer { width: 100%; } } 
+body { background-color:#000000; padding:0;  margin: 0; }
+.textstyle1 { text-align:left; }
+#container_16c06f69 { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:30px; background:none; box-shadow: 0px 0px 7px 0px rgba(0, 0, 0, 0.588235);  }
+#container_16c06f69_padding { margin: 10px; display: block;  }
+.textstyle2 { text-align:center; }
+#container_74487854 { box-sizing: border-box; vertical-align: top; position:relative; display: inline-block; width:100%; min-height:30px; background:none; border: 1px solid #404040;  }
+#img_fe2fc3f { vertical-align: bottom; border-radius: 15px; position:relative; display: inline-block; float:left; width:10%; background:none; height:auto;  }
+#heading_3c1a7df6 { vertical-align: bottom; position:relative; display: inline-block; float:left; background:none;  }
+#heading_3c1a7df6_padding { margin: 5px 10px 5px 10px;display: block;  }
+.textstyle3 { text-align:left;display: block }
+.textstyle4 { font-size:18pt; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF;  }
+.textstyle5 { font-size:18pt; font-family:'Century Gothic', CenturyGothic, AppleGothic, sans-serif; color:#FFFFFF;  }
+.textstyle6 { text-align:right; }
+.vcenterstyle1 { display: table; width: 100%; height: 100%; }
+.vcenterstyle2 { display: table-cell; vertical-align: middle; }
+.textstyle7 { font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF;  }
+.textstyle8 { font-size:11pt; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF;  }
+#container_3bca5026 { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:156px; background:none;  }
+#container_3bca5026_padding { margin: 10px; display: block;  }
+.textstyle9 { font-size:24pt; font-family:'Century Gothic', CenturyGothic, AppleGothic, sans-serif; color:#FFFFFF; font-style:italic;  }
+.textstyle10 { font-size:24pt; font-family:'Century Gothic', CenturyGothic, AppleGothic, sans-serif; color:#FFFFFF; font-style:italic; font-weight:bold;  }
+.textstyle11 { font-size:20pt; font-family:'Century Gothic', CenturyGothic, AppleGothic, sans-serif; color:#8F59C5;  }
+.textstyle12 { font-size:20pt; font-family:'Century Gothic', CenturyGothic, AppleGothic, sans-serif; color:#8000FF;  }
+.textstyle13 { font-size:16pt; font-family:'Century Gothic', CenturyGothic, AppleGothic, sans-serif; color:#FFFFFF;  }
+.textstyle14 { font-size:20pt; font-family:'Century Gothic', CenturyGothic, AppleGothic, sans-serif; color:#FFFFFF;  }
+#container_35965677 { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:150px; background:none;  }
+#container_35965677_padding { margin: 10px; display: block;  }
+.textstyle15 { font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#000000;  }
+#container_5ce8949f { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:150px; background:none;  }
+#container_5ce8949f_padding { margin: 10px; display: block;  }
+.textstyle16 { font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF; font-weight:bold;  }
+.textstyle17 { font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF; font-style:italic; font-weight:bold;  }
+#gallery_49895880 { overflow:hidden; vertical-align: bottom; position:relative; display: inline-block; width:100%;  }
+@media only screen and (max-width: 600px)
+{
+		#container_3bca5026 { width:100%;  }
+}

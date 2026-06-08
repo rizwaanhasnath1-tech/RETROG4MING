@@ -1,0 +1,43 @@
+h1, h2, h3 { margin:0; padding:0; font-weight:normal; font-style:normal; }
+a { color:#5D5D9E; } 
+a:visited { color:#5D5D9E; } 
+a:active { color:#5C615E; } 
+a:hover { color:#B2B3B4; } 
+html, body { min-height: 100% } 
+#button_1fd37729 { vertical-align: bottom; border-radius: 16px; position:relative; display: inline-block; margin:4px 0px 0px 0px;width:120px; height:32px; background-color:#8000FF; box-shadow: 7px 7px 10px -5px rgba(0, 0, 0, 0.784314);  }
+#button_1fd37729:hover { background-color:#8000FF;  }
+#button_1fd37729:hover span { color:#FFFFFF; }
+#button_74c5dc35 { vertical-align: bottom; border-radius: 16px; position:relative; display: inline-block; margin:4px 0px 0px 0px;width:120px; height:32px; background-color:#8000FF; box-shadow: 7px 7px 10px -5px rgba(0, 0, 0, 0.784314);  }
+#button_74c5dc35:hover { background-color:#8000FF;  }
+#button_74c5dc35:hover span { color:#FFFFFF; }
+#button_717efdca { vertical-align: bottom; border-radius: 16px; position:relative; display: inline-block; margin:4px 0px 0px 0px;width:120px; height:32px; background-color:#8000FF; box-shadow: 7px 7px 10px -5px rgba(0, 0, 0, 0.784314);  }
+#button_717efdca:hover { background-color:#8000FF;  }
+#button_717efdca:hover span { color:#FFFFFF; }
+body { background-color:#FFFFFF; background: linear-gradient(to bottom, #000000, #FFFFFF); background-repeat: no-repeat; padding:0;  margin: 0; }
+.textstyle1 { text-align:left; }
+#container_13c9e25a { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:30px; background:none; box-shadow: 0px 0px 7px 0px rgba(0, 0, 0, 0.588235);  }
+#container_13c9e25a_padding { margin: 10px; display: block;  }
+.textstyle2 { text-align:center; }
+#container_76372fca { box-sizing: border-box; vertical-align: top; position:relative; display: inline-block; width:100%; min-height:30px; background-color:#FFFFFF; background: linear-gradient(to bottom, #000000, #FFFFFF); border: 1px solid #404040;  }
+#img_3ca701ed { vertical-align: bottom; position:relative; display: inline-block; float:left; width:10%; background:none; height:auto;  }
+#heading_62a75dad { vertical-align: bottom; position:relative; display: inline-block; float:left; background:none;  }
+#heading_62a75dad_padding { margin: 5px 10px 5px 10px;display: block;  }
+.textstyle3 { text-align:left;display: block }
+.textstyle4 { font-size:18pt; font-family:Arial, Helvetica, sans-serif; color:#8000FF;  }
+.textstyle5 { font-size:18pt; font-family:'Century Gothic', CenturyGothic, AppleGothic, sans-serif; color:#FFFFFF;  }
+.textstyle6 { text-align:right; }
+.vcenterstyle1 { display: table; width: 100%; height: 100%; }
+.vcenterstyle2 { display: table-cell; vertical-align: middle; }
+.textstyle7 { font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF;  }
+.textstyle8 { font-size:11pt; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF;  }
+#container_19c14bed { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:150px; background:none;  }
+#container_19c14bed_padding { margin: 10px; display: block;  }
+.textstyle9 { font-size:44pt; font-family:'Century Gothic', CenturyGothic, AppleGothic, sans-serif; color:#FFFFFF;  }
+.textstyle10 { font-size:44pt; font-family:'Century Gothic', CenturyGothic, AppleGothic, sans-serif; color:#000000;  }
+#form_70082cb5 { vertical-align: top; position:relative; display: inline-block; width:50%; min-height:150px; background:none;  }
+#form_70082cb5_padding { margin: 10px; display: block;  }
+.textstyle11 { font-size:16pt; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF;  }
+#edit_2e18e390 { box-sizing: border-box; vertical-align: bottom; position:relative; display: inline-block; width:150px; height:30px; background-color:#FFFFFF; border: 1px solid #A0A0A0; font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#000000;  }
+#edit_1789df23 { box-sizing: border-box; vertical-align: bottom; position:relative; display: inline-block; width:150px; height:30px; background-color:#FFFFFF; border: 1px solid #A0A0A0; font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#000000;  }
+#combo_797a0fc1 { box-sizing: border-box; vertical-align: bottom; position:relative; display: inline-block; width:191px; height:25px; background-color:#FFFFFF; border: 1px solid #A0A0A0; font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#000000;  }
+#button_7107b4be { vertical-align: bottom; position:relative; display: inline-block; width:100px; height:30px; font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#000000;  }
